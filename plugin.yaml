@@ -1,0 +1,6 @@
+id: xiaoyu-proactive
+name: 小鱼主动开口
+version: 0.8.0
+description: 基于官方「自主性」插件修改：在用户配置的时段、概率、预算与护栏下唤起已接入会话，并管理会话意图、明确约定与主动判断记录。
+apiVersion: "1.0.0"
+optionalDepends: [qq]
